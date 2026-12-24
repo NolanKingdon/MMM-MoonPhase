@@ -84,7 +84,9 @@ Module.register("MMM-MoonPhase", {
 			pt: "translations/pt-br.json",
 			ru: "translations/ru.json",
 			cs: "translations/cs.json",
-			nl: "translations/nl.json"
+			nl: "translations/nl.json",
+			hu: "translations/hu.json",
+			ro: "translations/ro.json"
 		};
 	},
 	socketNotificationReceived: function (notification, payload) {
