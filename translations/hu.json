@@ -1,0 +1,14 @@
+{
+  "TITLE": "Holdfázis",
+  "UPDATE": "Frissítés",
+  "NEW": "Újhold",
+  "WAX_CRESC": "Növekvő holdsarló",
+  "FIRST": "Első negyed",
+  "WAX_GIB": "Növekvő hold",
+  "FULL": "Telihold",
+  "WAN_GIB": "Fogyó hold",
+  "THIRD": "Utolsó negyed",
+  "WAN_CRESC": "Fogyó holdsarló",
+  "DAYS": "nap",
+  "NEXT_FULL": "Következő telihold"
+}
